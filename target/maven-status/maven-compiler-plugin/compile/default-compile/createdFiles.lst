@@ -1,0 +1,16 @@
+com/samsung/mes/service/RecipeService.class
+com/samsung/mes/repository/ProductRepository.class
+com/samsung/mes/dto/ProcessDto.class
+com/samsung/mes/repository/CompanyRepository.class
+com/samsung/mes/MesApplication.class
+com/samsung/mes/repository/ProcessRepository.class
+com/samsung/mes/repository/ProjectRepository.class
+com/samsung/mes/entity/Recipe.class
+com/samsung/mes/entity/Company.class
+com/samsung/mes/controller/MasterDataController.class
+com/samsung/mes/controller/RecipeController.class
+com/samsung/mes/entity/Product.class
+com/samsung/mes/repository/RecipeRepository.class
+com/samsung/mes/entity/Process.class
+com/samsung/mes/entity/Project.class
+com/samsung/mes/dto/RecipeDto.class
